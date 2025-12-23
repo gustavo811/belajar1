@@ -1,0 +1,1 @@
+import javax.swing.*; public class ListFrame extends JFrame{ public ListFrame(){ setTitle("List Barang"); setSize(400,300); setLocationRelativeTo(null); setVisible(true);} }

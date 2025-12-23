@@ -1,0 +1,1 @@
+import javax.swing.*; public class FormFrame extends JFrame{ public FormFrame(){ setTitle("Input Barang"); setSize(300,200); setLocationRelativeTo(null); setVisible(true);} }

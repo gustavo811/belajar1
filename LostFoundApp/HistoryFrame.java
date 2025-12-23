@@ -1,0 +1,1 @@
+import javax.swing.*; public class HistoryFrame extends JFrame{ public HistoryFrame(){ setTitle("History"); setSize(300,200); setLocationRelativeTo(null); setVisible(true);} }
